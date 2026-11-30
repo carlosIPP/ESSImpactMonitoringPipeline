@@ -13,3 +13,7 @@ The current version of the pipeline is **Version 1.0**, located in the `v1.0` di
 The Institute of Public Goods and Policies (iPP) is a research center belonging to the Spanish National Research Council (CSIC), established in 2007 and specialized in the study of public policy and the main social, political, and economic challenges.
 
 Its primary goal is to generate scientific knowledge that enables a better understanding of how societies function and that contributes to the design and evaluation of evidence-based public policies. It is characterized by an interdisciplinary approach, combining different areas of the social sciences such as sociology, political science, and economics. Its main research lines include the welfare state, social inequalities, political participation, public opinion, scientific and technological innovation, and environmental policy. The institute is made up of several research groups that carry out both national and international projects using quantitative and qualitative methodologies. It also collaborates with universities, public institutions, and other research centers.
+
+## WP10 iPP Members and Contact
+
+*Pending*
